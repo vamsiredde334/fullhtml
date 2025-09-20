@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Colored Corners and Center Circle</title>
+  <style>
+    .container {
+      position: relative;
+      width: 100%;
+      height: 700px;
+      border: 4px solid #222;
+      margin: 40px auto;
+      background: #fff;
+    }
+    .corner {
+      position: absolute;
+      width: 70px;
+      height: 70px;
+      height: 30%;
+      width: 30%;
+    }
+    .top-left {
+      top: 0;
+      left: 0;
+      background: orange;
+    }
+    .top-right {
+      top: 0;
+      right: 0;
+      background: #f33;
+    }
+    .bottom-left {
+      bottom: 0;
+      left: 0;
+      background: #7fd5f6;
+    }
+    .bottom-right {
+      bottom: 0;
+      right: 0;
+      background: #7eda37;
+    }
+    .center-circle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 90px;
+      height: 90px;
+      margin-left: -45px;
+      margin-top: -45px;
+      border: 3px solid #222;
+      border-radius: 50%;
+      background: transparent;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="corner top-left"></div>
+    <div class="corner top-right"></div>
+    <div class="corner bottom-left"></div>
+    <div class="corner bottom-right"></div>
+    <div class="center-circle"></div>
+  </div>
+</body>
+</html>

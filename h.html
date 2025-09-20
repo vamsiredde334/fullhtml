@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Registration Form</title>
+  <script src="a.js"></script>
+</head>
+<body>
+  <h1>STUDENT DETAILS</h1>
+  <form id="registrationform">
+    
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter fullname" required /><br><br>
+    
+    <label for="fathername">Father's Name:</label>
+    <input type="text" id="fathername" name="fathername" placeholder="Enter Fathername" required /><br><br>
+    
+    <label for="mothername">Mother's Name:</label>
+    <input type="text" id="mothername" name="mothername" placeholder="Enter Mothername" required /><br><br>
+    
+    <label for="dob">DOB:</label>
+    <input type="date" id="dob" name="dob" required /><br><br>
+    
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone" placeholder="0000000000" pattern="[0-9]{10}" maxlength="10" required /><br><br>
+    
+    <label for="email">Valid Email:</label>
+    <input type="email" id="email" name="email" placeholder="xyz@gmail.com" required /><br><br>
+    
+
+    <label>Gender:</label>
+    <input type="radio" id="male" name="gender" value="Male" required />
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="Female" />
+    <label for="female">Female</label><br><br>
+    
+    <label>Department:</label>
+    <input type="radio" id="cse" name="department" value="CSE" required />
+    <label for="cse">CSE</label>
+    <input type="radio" id="ece" name="department" value="ECE" />
+    <label for="ece">ECE</label>
+    <input type="radio" id="eee" name="department" value="EEE" />
+    <label for="eee">EEE</label><br><br>
+    
+    <label>Course:</label>
+    <input type="radio" id="c" name="course" value="C" required />
+    <label for="c">C</label>
+    <input type="radio" id="cpp" name="course" value="C++" />
+    <label for="cpp">C++</label>
+    <input type="radio" id="java" name="course" value="Java" />
+    <label for="java">Java</label>
+    <input type="radio" id="python" name="course" value="Python" />
+    <label for="python">Python</label>
+    <input type="radio" id="devops" name="course" value="DevOps" />
+    <label for="devops">DevOps</label><br><br>
+    
+    <input type="submit" value="Submit Form">
+    <input type="reset" value="Reset Form">
+    
+  </form>
+
+  <h2>Submitted Details:</h2>
+  <pre id="output"></pre>
+
+  
+</body>
+</html>

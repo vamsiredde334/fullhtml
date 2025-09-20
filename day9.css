@@ -1,0 +1,11 @@
+body{
+    position: relative;
+}
+div{
+    background-color: black;
+}
+a1{
+    position: absolute;
+    top: 0px;
+    right: 50px;
+}
